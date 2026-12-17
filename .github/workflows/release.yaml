@@ -30,7 +30,7 @@ jobs:
           trap 'rm -f "${RUNNER_TEMP}/crx.pem"' EXIT
           npx --yes crx3@2.0.0 --key "${RUNNER_TEMP}/crx.pem" --crx "dist/spicy-red-${GITHUB_REF_NAME}.crx" --zip "dist/spicy-red-${GITHUB_REF_NAME}.zip" -- staging
       - name: 'Create Release'
-        uses: 'softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60'
+        uses: 'softprops/action-gh-release@76df9a0d4636bcedaa4271df5a97749b18adabf5'
         with:
           files: 'dist/*'
           fail_on_unmatched_files: true
